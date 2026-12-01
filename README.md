@@ -73,8 +73,8 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
   <tr>
     <td colspan="3">
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/contributions-compact-33c2c96c5013.svg">
-  <img src="./assets/contributions-33c2c96c5013.svg" width="100%" alt="94 public upstream PRs across 25 repositories: 49 merged, 37 open, 8 closed without merging.">
+  <source media="(max-width: 600px)" srcset="./assets/contributions-compact-ce3d215d491a.svg">
+  <img src="./assets/contributions-ce3d215d491a.svg" width="100%" alt="94 public upstream PRs across 25 repositories: 49 merged, 36 open, 9 closed without merging.">
 </picture>
     </td>
   </tr>
@@ -93,7 +93,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
       <a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Ahuggingface%2Fdatasets&amp;type=pullrequests">Hugging Face Datasets</a> <sub>1 merged · 7 open</sub><br>
       <a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Ahuggingface%2Flerobot&amp;type=pullrequests">LeRobot</a> <sub>1 open</sub><br>
       <a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Aollama%2Follama&amp;type=pullrequests">Ollama</a> <sub>2 open</sub><br>
-      <a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Apandas-dev%2Fpandas&amp;type=pullrequests">pandas</a> <sub>1 open</sub><br>
+      <a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Apandas-dev%2Fpandas&amp;type=pullrequests">pandas</a> <sub>1 closed</sub><br>
       <a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Aroot-project%2Froot&amp;type=pullrequests">ROOT</a> <sub>1 closed</sub>
     </td>
     <td width="33%" valign="top">
@@ -185,7 +185,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 | openhwfoundation/cv32e40p | <a href="https://github.com/openhwfoundation/cv32e40p/pull/1083">#1083 · Fix Bender source list for the current core</a> | Open |
 | openhwfoundation/cv32e40p | <a href="https://github.com/openhwfoundation/cv32e40p/pull/1082">#1082 · Document misaligned access atomicity</a> | Merged |
 | openhwfoundation/cv32e40p | <a href="https://github.com/openhwfoundation/cv32e40p/pull/1081">#1081 · Fix nested port lists in example constraints</a> | Open |
-| pandas-dev/pandas | <a href="https://github.com/pandas-dev/pandas/pull/71269">#71269 · BUG preserve error bars when plot labels are changed</a> | Open |
+| pandas-dev/pandas | <a href="https://github.com/pandas-dev/pandas/pull/71269">#71269 · BUG preserve error bars when plot labels are changed</a> | Closed |
 | piyush588/vibeCI | <a href="https://github.com/piyush588/vibeCI/pull/22">#22 · Add Netlify configuration preflight checks</a> | Open |
 | piyush588/vibeCI | <a href="https://github.com/piyush588/vibeCI/pull/14">#14 · Add Bun test runner detection</a> | Merged |
 | prettier/prettier | <a href="https://github.com/prettier/prettier/pull/20312">#20312 · Keep method chains stable when the last argument expands</a> | Closed |
@@ -215,7 +215,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 
 </details>
 
-<p><sub>Public upstream PRs · Updated 2026-11-30 · <a href="https://github.com/jinchuntan/jinchuntan/actions/workflows/update-profile.yml">Auto-refresh ~6h</a></sub></p>
+<p><sub>Public upstream PRs · Updated 2026-12-01 · <a href="https://github.com/jinchuntan/jinchuntan/actions/workflows/update-profile.yml">Auto-refresh ~6h</a></sub></p>
 
 <!-- CONTRIBUTIONS:END -->
 

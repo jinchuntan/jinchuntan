@@ -1,6 +1,6 @@
 {
   "username": "jinchuntan",
-  "checked_on": "2026-11-30",
+  "checked_on": "2026-12-01",
   "pull_requests": [
     {
       "repository": "8f4e/8f4e",
@@ -542,9 +542,9 @@
       "repository": "pandas-dev/pandas",
       "number": 71269,
       "title": "BUG preserve error bars when plot labels are changed",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/pandas-dev/pandas/pull/71269",
-      "updated_at": "2026-11-24T01:09:50Z"
+      "updated_at": "2026-12-01T01:23:33Z"
     },
     {
       "repository": "piyush588/vibeCI",
