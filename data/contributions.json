@@ -1,6 +1,6 @@
 {
   "username": "jinchuntan",
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-17",
   "pull_requests": [
     {
       "repository": "8f4e/8f4e",
@@ -720,7 +720,7 @@
       "title": "fix(report): classify metric generation errors as failures",
       "status": "Open",
       "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4695",
-      "updated_at": "2026-10-17T19:06:23Z"
+      "updated_at": "2026-12-17T00:07:43Z"
     },
     {
       "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
@@ -728,7 +728,7 @@
       "title": "fix(drc): preserve violations in nested report categories",
       "status": "Open",
       "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4696",
-      "updated_at": "2026-10-17T18:55:43Z"
+      "updated_at": "2026-12-17T00:07:41Z"
     },
     {
       "repository": "VLSIDA/OpenRAM",
