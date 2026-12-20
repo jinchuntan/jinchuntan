@@ -1,6 +1,6 @@
 {
   "username": "jinchuntan",
-  "checked_on": "2026-12-19",
+  "checked_on": "2026-12-20",
   "pull_requests": [
     {
       "repository": "8f4e/8f4e",
@@ -342,41 +342,41 @@
       "repository": "khoj-ai/khoj",
       "number": 1455,
       "title": "Fix public agent discovery on self-hosted installs",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/khoj-ai/khoj/pull/1455",
-      "updated_at": "2026-10-23T02:56:01Z"
+      "updated_at": "2026-12-20T01:42:50Z"
     },
     {
       "repository": "khoj-ai/khoj",
       "number": 1456,
       "title": "Keep web search connectivity checks off the event loop",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/khoj-ai/khoj/pull/1456",
-      "updated_at": "2026-10-23T03:53:05Z"
+      "updated_at": "2026-12-20T01:42:54Z"
     },
     {
       "repository": "khoj-ai/khoj",
       "number": 1457,
       "title": "fix(emacs): show PDF filenames and page numbers in search",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/khoj-ai/khoj/pull/1457",
-      "updated_at": "2026-10-23T04:17:41Z"
+      "updated_at": "2026-12-20T01:43:00Z"
     },
     {
       "repository": "khoj-ai/khoj",
       "number": 1458,
       "title": "fix(emacs): render Org file titles as search headings",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/khoj-ai/khoj/pull/1458",
-      "updated_at": "2026-10-23T04:35:10Z"
+      "updated_at": "2026-12-20T01:42:58Z"
     },
     {
       "repository": "khoj-ai/khoj",
       "number": 1459,
       "title": "feat(email): support SMTP for self-hosted installs",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/khoj-ai/khoj/pull/1459",
-      "updated_at": "2026-10-23T06:09:48Z"
+      "updated_at": "2026-12-20T01:43:02Z"
     },
     {
       "repository": "KLayout/klayout",
@@ -720,7 +720,7 @@
       "title": "fix(report): classify metric generation errors as failures",
       "status": "Open",
       "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4695",
-      "updated_at": "2026-12-19T06:26:33Z"
+      "updated_at": "2026-12-20T00:07:32Z"
     },
     {
       "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
@@ -728,7 +728,7 @@
       "title": "fix(drc): preserve violations in nested report categories",
       "status": "Open",
       "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4696",
-      "updated_at": "2026-12-19T06:28:48Z"
+      "updated_at": "2026-12-20T00:07:30Z"
     },
     {
       "repository": "VLSIDA/OpenRAM",

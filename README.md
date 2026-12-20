@@ -73,8 +73,8 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
   <tr>
     <td colspan="3">
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/contributions-compact-ce3d215d491a.svg">
-  <img src="./assets/contributions-ce3d215d491a.svg" width="100%" alt="94 public upstream PRs across 25 repositories: 49 merged, 36 open, 9 closed without merging.">
+  <source media="(max-width: 600px)" srcset="./assets/contributions-compact-1d3be8bd0a39.svg">
+  <img src="./assets/contributions-1d3be8bd0a39.svg" width="100%" alt="94 public upstream PRs across 25 repositories: 49 merged, 31 open, 14 closed without merging.">
 </picture>
     </td>
   </tr>
@@ -110,7 +110,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 </table>
 
 <p><strong>More repositories</strong><br>
-<a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Acodexu%2Fnote-gen&amp;type=pullrequests">codexu/note-gen</a> <sub>6 merged · 7 open</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Afleetpilot-dev%2FFleetPilot&amp;type=pullrequests">fleetpilot-dev/FleetPilot</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Ahanzoai%2Fml&amp;type=pullrequests">hanzoai/ml</a> <sub>1 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Akhoj-ai%2Fkhoj&amp;type=pullrequests">khoj-ai/khoj</a> <sub>5 open</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alanggenius%2Fdify&amp;type=pullrequests">langgenius/dify</a> <sub>1 open · 2 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alfnovo%2Fopen-notebook&amp;type=pullrequests">lfnovo/open-notebook</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Aopenhwfoundation%2Fcv32e40p&amp;type=pullrequests">openhwfoundation/cv32e40p</a> <sub>3 merged · 4 open</sub>
+<a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Acodexu%2Fnote-gen&amp;type=pullrequests">codexu/note-gen</a> <sub>6 merged · 7 open</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Afleetpilot-dev%2FFleetPilot&amp;type=pullrequests">fleetpilot-dev/FleetPilot</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Ahanzoai%2Fml&amp;type=pullrequests">hanzoai/ml</a> <sub>1 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Akhoj-ai%2Fkhoj&amp;type=pullrequests">khoj-ai/khoj</a> <sub>5 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alanggenius%2Fdify&amp;type=pullrequests">langgenius/dify</a> <sub>1 open · 2 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alfnovo%2Fopen-notebook&amp;type=pullrequests">lfnovo/open-notebook</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Aopenhwfoundation%2Fcv32e40p&amp;type=pullrequests">openhwfoundation/cv32e40p</a> <sub>3 merged · 4 open</sub>
 </p>
 
 <details>
@@ -160,11 +160,11 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 | huggingface/datasets | <a href="https://github.com/huggingface/datasets/pull/8841">#8841 · Handle UTF-8 BOMs in every JSON input file</a> | Open |
 | huggingface/datasets | <a href="https://github.com/huggingface/datasets/pull/8840">#8840 · Fix indices buffer loading in Dataset.from_buffer</a> | Merged |
 | huggingface/lerobot | <a href="https://github.com/huggingface/lerobot/pull/5004">#5004 · Add image size and JPEG quality controls to dataset viewer</a> | Open |
-| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1459">#1459 · feat(email): support SMTP for self-hosted installs</a> | Open |
-| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1458">#1458 · fix(emacs): render Org file titles as search headings</a> | Open |
-| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1457">#1457 · fix(emacs): show PDF filenames and page numbers in search</a> | Open |
-| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1456">#1456 · Keep web search connectivity checks off the event loop</a> | Open |
-| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1455">#1455 · Fix public agent discovery on self-hosted installs</a> | Open |
+| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1459">#1459 · feat(email): support SMTP for self-hosted installs</a> | Closed |
+| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1458">#1458 · fix(emacs): render Org file titles as search headings</a> | Closed |
+| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1457">#1457 · fix(emacs): show PDF filenames and page numbers in search</a> | Closed |
+| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1456">#1456 · Keep web search connectivity checks off the event loop</a> | Closed |
+| khoj-ai/khoj | <a href="https://github.com/khoj-ai/khoj/pull/1455">#1455 · Fix public agent discovery on self-hosted installs</a> | Closed |
 | KLayout/klayout | <a href="https://github.com/KLayout/klayout/pull/2516">#2516 · Use explicit LEF files without directory scanning</a> | Closed |
 | langchain-ai/langchainjs | <a href="https://github.com/langchain-ai/langchainjs/pull/11975">#11975 · feat(mcp-adapters): support progress timeout resets</a> | Open |
 | langchain-ai/langchainjs | <a href="https://github.com/langchain-ai/langchainjs/pull/11974">#11974 · fix(google-common): preserve anyOf tool schemas</a> | Open |
@@ -215,7 +215,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 
 </details>
 
-<p><sub>Public upstream PRs · Updated 2026-12-19 · <a href="https://github.com/jinchuntan/jinchuntan/actions/workflows/update-profile.yml">Auto-refresh ~6h</a></sub></p>
+<p><sub>Public upstream PRs · Updated 2026-12-20 · <a href="https://github.com/jinchuntan/jinchuntan/actions/workflows/update-profile.yml">Auto-refresh ~6h</a></sub></p>
 
 <!-- CONTRIBUTIONS:END -->
 
