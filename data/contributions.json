@@ -728,7 +728,7 @@
       "title": "fix(drc): preserve violations in nested report categories",
       "status": "Open",
       "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/pull/4696",
-      "updated_at": "2026-12-22T08:39:35Z"
+      "updated_at": "2026-12-24T10:35:48Z"
     },
     {
       "repository": "VLSIDA/OpenRAM",
