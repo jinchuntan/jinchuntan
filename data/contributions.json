@@ -1,6 +1,6 @@
 {
   "username": "jinchuntan",
-  "checked_on": "2026-12-27",
+  "checked_on": "2026-12-28",
   "pull_requests": [
     {
       "repository": "8f4e/8f4e",
@@ -198,9 +198,9 @@
       "repository": "codexu/note-gen",
       "number": 1309,
       "title": "fix(#1046): open note links from AI replies inside NoteGen",
-      "status": "Open",
+      "status": "Closed",
       "url": "https://github.com/codexu/note-gen/pull/1309",
-      "updated_at": "2026-10-22T18:58:34Z"
+      "updated_at": "2026-12-27T23:22:45Z"
     },
     {
       "repository": "codexu/note-gen",
@@ -424,7 +424,7 @@
       "title": "fix(web): avoid redundant indexing notifications",
       "status": "Open",
       "url": "https://github.com/langgenius/dify/pull/44359",
-      "updated_at": "2026-10-22T03:45:57Z"
+      "updated_at": "2026-12-28T07:03:34Z"
     },
     {
       "repository": "langgenius/dify",

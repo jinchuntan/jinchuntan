@@ -73,8 +73,8 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
   <tr>
     <td colspan="3">
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/contributions-compact-1d3be8bd0a39.svg">
-  <img src="./assets/contributions-1d3be8bd0a39.svg" width="100%" alt="94 public upstream PRs across 25 repositories: 49 merged, 31 open, 14 closed without merging.">
+  <source media="(max-width: 600px)" srcset="./assets/contributions-compact-943f14870262.svg">
+  <img src="./assets/contributions-943f14870262.svg" width="100%" alt="94 public upstream PRs across 25 repositories: 49 merged, 30 open, 15 closed without merging.">
 </picture>
     </td>
   </tr>
@@ -110,7 +110,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 </table>
 
 <p><strong>More repositories</strong><br>
-<a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Acodexu%2Fnote-gen&amp;type=pullrequests">codexu/note-gen</a> <sub>6 merged · 7 open</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Afleetpilot-dev%2FFleetPilot&amp;type=pullrequests">fleetpilot-dev/FleetPilot</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Ahanzoai%2Fml&amp;type=pullrequests">hanzoai/ml</a> <sub>1 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Akhoj-ai%2Fkhoj&amp;type=pullrequests">khoj-ai/khoj</a> <sub>5 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alanggenius%2Fdify&amp;type=pullrequests">langgenius/dify</a> <sub>1 open · 2 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alfnovo%2Fopen-notebook&amp;type=pullrequests">lfnovo/open-notebook</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Aopenhwfoundation%2Fcv32e40p&amp;type=pullrequests">openhwfoundation/cv32e40p</a> <sub>3 merged · 4 open</sub>
+<a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Acodexu%2Fnote-gen&amp;type=pullrequests">codexu/note-gen</a> <sub>6 merged · 6 open · 1 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Afleetpilot-dev%2FFleetPilot&amp;type=pullrequests">fleetpilot-dev/FleetPilot</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Ahanzoai%2Fml&amp;type=pullrequests">hanzoai/ml</a> <sub>1 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Akhoj-ai%2Fkhoj&amp;type=pullrequests">khoj-ai/khoj</a> <sub>5 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alanggenius%2Fdify&amp;type=pullrequests">langgenius/dify</a> <sub>1 open · 2 closed</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Alfnovo%2Fopen-notebook&amp;type=pullrequests">lfnovo/open-notebook</a> <sub>2 merged</sub><br><br><a href="https://github.com/search?q=is%3Apr+author%3Ajinchuntan+repo%3Aopenhwfoundation%2Fcv32e40p&amp;type=pullrequests">openhwfoundation/cv32e40p</a> <sub>3 merged · 4 open</sub>
 </p>
 
 <details>
@@ -140,7 +140,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 | codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1312">#1312 · fix(#1294): keep tab content paired with its file snapshot</a> | Merged |
 | codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1311">#1311 · feat(#1056): customize HTML exports with CSS and JavaScript</a> | Open |
 | codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1310">#1310 · feat(#943): add Gitea image hosting</a> | Open |
-| codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1309">#1309 · fix(#1046): open note links from AI replies inside NoteGen</a> | Open |
+| codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1309">#1309 · fix(#1046): open note links from AI replies inside NoteGen</a> | Closed |
 | codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1308">#1308 · feat(#1200): add independent inline code colors</a> | Open |
 | codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1307">#1307 · feat(#1235): convert headings and text from the selection toolbar</a> | Merged |
 | codexu/note-gen | <a href="https://github.com/codexu/note-gen/pull/1306">#1306 · fix(#1081): keep records visible in narrow desktop windows</a> | Merged |
@@ -215,7 +215,7 @@ Also: [ProcurePilot](https://github.com/jinchuntan/procurepilot) · [GotongFlow]
 
 </details>
 
-<p><sub>Public upstream PRs · Updated 2026-12-27 · <a href="https://github.com/jinchuntan/jinchuntan/actions/workflows/update-profile.yml">Auto-refresh ~6h</a></sub></p>
+<p><sub>Public upstream PRs · Updated 2026-12-28 · <a href="https://github.com/jinchuntan/jinchuntan/actions/workflows/update-profile.yml">Auto-refresh ~6h</a></sub></p>
 
 <!-- CONTRIBUTIONS:END -->
 
